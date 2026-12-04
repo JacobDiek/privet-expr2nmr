@@ -1,0 +1,108 @@
+pathway,name,n_sig_genes,gene_root_vs_leaf_log2fc,n_nmr_compounds,nmr_root_minus_shoot,compounds
+PWY-5337,stachyose biosynthesis,16,-2.02,2,0.019,Sucrose; Myo-inositol
+PWY-6524,lychnose and isolychnose biosynthesis,15,-1.85,2,0.019,Sucrose; Myo-inositol
+METSYN-PWY,superpathway of L-homoserine and L-methionine biosynthesis,5,-1.406,2,0.269,L-aspartic-acid; L-Homoserine
+PWY-7294,D-xylose degradation IV,6,-1.202,2,0.079,Glycolate; Malic-acid
+PWY-724,"superpathway of L-lysine, L-threonine and L-methionine biosynthesis II",13,-1.115,2,0.269,L-aspartic-acid; L-Homoserine
+P4-PWY,"superpathway of L-lysine, L-threonine and L-methionine biosynthesis I",18,-0.616,2,0.269,L-Homoserine; L-aspartic-acid
+PWY-5257,superpathway of pentose and pentitol degradation,17,-0.444,2,0.079,Glycolate; Malic-acid
+PWY-4983,nitric oxide biosynthesis II (mammals,15,-0.418,2,0.286,L-aspartic-acid; L-arginine
+ASPARAGINE-SYN,L-asparagine Biosynthesis,14,-0.371,2,0.587,L-glutamine; L-aspartic-acid
+IND-AMINO-ACID-SYN,Proteinogenic Amino Acid Biosynthesis,209,-0.371,6,0.442,L-alanine; L-aspartic-acid; L-Homoserine; L-arginine; L-glutamine; Citrate
+THREONINE-BIOSYNTHESIS,L-threonine Biosynthesis,7,-0.37,2,0.269,L-Homoserine; L-aspartic-acid
+PWY0-781,aspartate superpathway,27,-0.322,3,0.401,L-glutamine; L-Homoserine; L-aspartic-acid
+NAD-SYN,NAD Biosynthesis,31,-0.295,2,0.587,L-glutamine; L-aspartic-acid
+MET-SAM-PWY,superpathway of <i>S</i>-adenosyl-L-methionine biosynthesis,12,-0.288,2,0.269,L-aspartic-acid; L-Homoserine
+PHOSLIPSYN2-PWY,superpathway of phospholipid biosynthesis II (plants,44,-0.277,2,0.361,Choline; Myo-inositol
+ARGININE-DEG,L-arginine Degradation,39,-0.27,2,0.286,L-aspartic-acid; L-arginine
+TRNA-CHARGING-PWY,tRNA charging,63,-0.267,4,0.512,L-glutamine; L-aspartic-acid; L-arginine; L-alanine
+ARGININE-SYN,L-arginine Biosynthesis,26,-0.24,3,0.412,L-glutamine; L-aspartic-acid; L-arginine
+C1-COMPOUNDS,C1 Compound Utilization and Assimilation,98,-0.212,2,0.308,Citrate; Malic-acid
+NUCLEO-DEG,Nucleoside and Nucleotide Degradation,56,-0.211,2,0.358,L-glutamine; '3-Ureidopropionic acid'
+ARGSYNBSUB-PWY,L-arginine biosynthesis II (acetyl cycle,23,-0.196,3,0.412,L-glutamine; L-aspartic-acid; L-arginine
+ARGSYN-PWY,L-arginine biosynthesis I (via L-ornithine,25,-0.181,3,0.412,L-glutamine; L-aspartic-acid; L-arginine
+PWY-5154,L-arginine biosynthesis III (via <i>N</i>-acetyl-L-citrulline,24,-0.174,3,0.412,L-glutamine; L-aspartic-acid; L-arginine
+PWY-5345,superpathway of L-methionine biosynthesis (by sulfhydrylation,10,-0.173,2,0.269,L-Homoserine; L-aspartic-acid
+PWY-7400,L-arginine biosynthesis IV (archaebacteria,19,-0.165,3,0.412,L-glutamine; L-aspartic-acid; L-arginine
+ARG+POLYAMINE-SYN,superpathway of arginine and polyamine biosynthesis,28,-0.141,3,0.412,L-glutamine; L-aspartic-acid; L-arginine
+AMINE-DEG,Amine and Polyamine Degradation,51,-0.122,5,0.514,Betaine; L-alanine; Ethanol; Malic-acid; Betaine-aldehyde
+PWY-5004,superpathway of L-citrulline metabolism,22,-0.119,3,0.412,L-glutamine; L-aspartic-acid; L-arginine
+PWY-4984,urea cycle,20,-0.115,2,0.286,L-aspartic-acid; L-arginine
+PWY66-373,sucrose degradation V (sucrose &alpha;-glucosidase,7,-0.108,2,-0.01,Sucrose; (+/-)-Glucose
+PWY-7115,"C4 photosynthetic carbon assimilation cycle, NAD-ME type",25,-0.071,3,0.452,L-aspartic-acid; Malic-acid; L-alanine
+PWY-7117,"C4 photosynthetic carbon assimilation cycle, PEPCK type",25,-0.049,3,0.452,L-aspartic-acid; Malic-acid; L-alanine
+PWY-3001,superpathway of L-isoleucine biosynthesis I,21,-0.036,2,0.269,L-Homoserine; L-aspartic-acid
+PWY-6549,L-glutamine biosynthesis III,27,0.083,2,0.621,L-glutamine; Citrate
+LIPAS-PWY,triacylglycerol degradation,13,0.091,2,-0.009,Glycerol; Palmitic-acid
+PWY-7211,superpathway of pyrimidine deoxyribonucleotides <i>de novo</i> biosynthesis,29,0.167,2,0.587,L-glutamine; L-aspartic-acid
+PWY0-162,superpathway of pyrimidine ribonucleotides <i>de novo</i> biosynthesis,22,0.168,2,0.587,L-glutamine; L-aspartic-acid
+POLYSACCHARIDES-DEG,Polysaccharide Degradation,124,0.195,3,-0.197,(+/-)-Glucose; Ferulic-acid; Methanol
+METHIONINE-SYN,L-methionine Biosynthesis,25,0.216,2,0.269,L-Homoserine; L-aspartic-acid
+ISOLEUCINE-SYN,L-isoleucine Biosynthesis,25,0.218,2,0.269,L-Homoserine; L-aspartic-acid
+GLYOXYLATE-BYPASS,glyoxylate cycle,12,0.229,2,0.308,Citrate; Malic-acid
+GLUTAMINE-SYN,L-glutamine Biosynthesis,32,0.252,2,0.621,L-glutamine; Citrate
+GLUTAMATE-SYN,L-glutamate Biosynthesis,13,0.277,2,0.364,L-glutamine; L-arginine
+PRPP-PWY,"superpathway of histidine, purine, and pyrimidine biosynthesis",43,0.294,2,0.587,L-glutamine; L-aspartic-acid
+SECONDARY-METABOLITE-BIOSYNTHESIS,Secondary Metabolite Biosynthesis,455,0.296,13,0.145,Taurine; 4-Hydroxyphenethyl-alcohol; (+/-)-Glucose; L-alanine; Sinapic-acid; Myo-inositol; L-aspartic-acid; Caffeine; 4-Hydroxy-3-methoxycinnamaldehyde; L-glutamine; Coniferyl-alcohol; Ferulic-acid; Sinapaldehyde
+ASPARTATE-DEG,L-aspartate Degradation,12,0.3,2,0.273,L-aspartic-acid; Malic-acid
+P105-PWY,TCA cycle IV (2-oxoglutarate decarboxylase,20,0.3,2,0.308,Citrate; Malic-acid
+PWY-5392,reductive TCA cycle II,17,0.322,2,0.308,Citrate; Malic-acid
+GLUTAMATE-DEG,L-glutamate Degradation,27,0.328,3,0.452,L-aspartic-acid; Malic-acid; L-alanine
+PWY-5686,UMP biosynthesis I,8,0.342,2,0.587,L-glutamine; L-aspartic-acid
+PWY-621,sucrose degradation III (sucrose invertase,14,0.364,2,-0.01,Sucrose; (+/-)-Glucose
+PWY-3722,glycine betaine biosynthesis II (Gram-positive bacteria,12,0.372,3,0.707,Choline; Betaine-aldehyde; Betaine
+NITROGEN-DEG,Nitrogen Compound Metabolism,45,0.375,3,0.412,L-glutamine; L-aspartic-acid; L-arginine
+PWY-561,superpathway of glyoxylate cycle and fatty acid degradation,27,0.389,2,0.308,Citrate; Malic-acid
+LIGNIN-SYN,Lignin Biosynthesis,72,0.393,3,-0.015,Coniferyl-alcohol; Sinapaldehyde; 4-Hydroxy-3-methoxycinnamaldehyde
+PWY-361,phenylpropanoid biosynthesis,69,0.416,3,-0.015,Coniferyl-alcohol; Sinapaldehyde; 4-Hydroxy-3-methoxycinnamaldehyde
+PWY-7238,sucrose biosynthesis II,11,0.419,2,-0.01,Sucrose; (+/-)-Glucose
+PWY-7790,UMP biosynthesis II,7,0.437,2,0.587,L-glutamine; L-aspartic-acid
+PWY-5913,partial TCA cycle (obligate autotrophs,36,0.444,3,0.375,L-aspartic-acid; Citrate; Malic-acid
+P23-PWY,reductive TCA cycle I,32,0.45,2,0.308,Citrate; Malic-acid
+PHENYLPROPANOID-SYN,Phenylpropanoid Derivative Biosynthesis,306,0.457,6,-0.033,(+/-)-Glucose; Sinapic-acid; 4-Hydroxy-3-methoxycinnamaldehyde; Coniferyl-alcohol; Ferulic-acid; Sinapaldehyde
+COUMARIN-SYN,Coumarin Biosynthesis,90,0.467,2,-0.08,(+/-)-Glucose; Ferulic-acid
+TCA-VARIANTS,TCA cycle,59,0.473,3,0.375,L-aspartic-acid; Citrate; Malic-acid
+CARBO-BIOSYNTHESIS,Sugar Biosynthesis,73,0.477,5,0.141,(+/-)-Glucose; Myo-inositol; Malic-acid; L-glutamine; Sucrose
+PWY-5690,TCA cycle II (plants and fungi,33,0.49,2,0.308,Citrate; Malic-acid
+PWY-6969,TCA cycle V (2-oxoglutarate:ferredoxin oxidoreductase,22,0.501,2,0.308,Citrate; Malic-acid
+TCA,TCA cycle I (prokaryotic,28,0.513,2,0.308,Citrate; Malic-acid
+TCA-GLYOX-BYPASS,superpathway of glyoxylate bypass and TCA,29,0.522,2,0.308,Citrate; Malic-acid
+CITRULBIO-PWY,L-citrulline biosynthesis,7,0.522,2,0.364,L-glutamine; L-arginine
+CINNAMATE-SYN,Cinnamate Biosynthesis,108,0.537,4,-0.057,Sinapic-acid; 4-Hydroxy-3-methoxycinnamaldehyde; Ferulic-acid; Sinapaldehyde
+PWY-6728,methylaspartate cycle,24,0.537,2,0.308,Citrate; Malic-acid
+PLANT-CELL-STRUCTURE,Plant Cell Structures,154,0.541,5,-0.044,Palmitic-acid; 4-Hydroxy-3-methoxycinnamaldehyde; Coniferyl-alcohol; Ferulic-acid; Sinapaldehyde
+SUGAR-NUCLEOTIDES,Sugar Nucleotide Biosynthesis,15,0.55,3,0.216,L-glutamine; Myo-inositol; (+/-)-Glucose
+N-CONTAINING-SECONDARY-CMPD-SYN,Nitrogen-Containing Secondary Compound Biosynthesis,174,0.56,5,0.24,L-aspartic-acid; Caffeine; 4-Hydroxy-3-methoxycinnamaldehyde; L-glutamine; Coniferyl-alcohol
+FERMENTATION-PWY,mixed acid fermentation,46,0.569,3,0.307,Citrate; Malic-acid; Ethanol
+PWY-6146,<i>Methanobacterium thermoautotrophicum</i> biosynthetic metabolism,71,0.578,3,0.452,L-aspartic-acid; Malic-acid; L-alanine
+PWY66-398,TCA cycle III (animals,36,0.591,2,0.308,Citrate; Malic-acid
+SUGAR-ALCOHOLS-DEG,Sugar Alcohol Degradation,67,0.627,3,0.154,Glycolate; Malic-acid; Ethanol
+CARBOXYLATES-DEG,Carboxylate Degradation,114,0.643,4,0.279,L-alanine; (+/-)-Glucose; Malic-acid; Ethanol
+PWY-6981,chitin biosynthesis,13,0.652,2,0.314,L-glutamine; (+/-)-Glucose
+PWY-1121,suberin monomers biosynthesis,70,0.667,2,-0.087,Palmitic-acid; Ferulic-acid
+HORMONE-SYN,Hormone Biosynthesis,157,0.672,2,0.693,Citrate; L-alanine
+PWY-6027,capsiconiate biosynthesis,26,0.687,2,-0.025,Coniferyl-alcohol; 4-Hydroxy-3-methoxycinnamaldehyde
+DENOVOPURINE2-PWY,superpathway of purine nucleotides <i>de novo</i> biosynthesis II,17,0.691,2,0.587,L-glutamine; L-aspartic-acid
+PWY-6873,long chain fatty acid ester synthesis (engineered,12,0.701,2,0.127,Palmitic-acid; Ethanol
+AROMATIC-COMPOUNDS-DEGRADATION,Aromatic Compound Degradation,100,0.711,2,-0.027,Coniferyl-alcohol; Ferulic-acid
+PWY-7389,superpathway of anaerobic energy metabolism (invertebrates,48,0.712,3,0.452,L-aspartic-acid; Malic-acid; L-alanine
+ALKALOIDS-SYN,Alkaloid Biosynthesis,142,0.716,5,0.24,L-aspartic-acid; Caffeine; 4-Hydroxy-3-methoxycinnamaldehyde; L-glutamine; Coniferyl-alcohol
+PWY-7254,TCA cycle VII (acetate-producers,16,0.754,2,0.308,Citrate; Malic-acid
+SECONDARY-METABOLITE-DEGRADATION,Secondary Metabolite Degradation,181,0.792,8,0.059,(+/-)-Glucose; Ethanol; Myo-inositol; Caffeine; Malic-acid; Glycolate; Coniferyl-alcohol; Ferulic-acid
+PWY-5464,superpathway of cytosolic glycolysis (plants,72,0.801,2,0.308,Citrate; Malic-acid
+UDPNACETYLGALSYN-PWY,UDP-<i>N</i>-acetyl-D-glucosamine biosynthesis II,8,0.81,2,0.314,L-glutamine; (+/-)-Glucose
+PYR-NUC-SYN,Pyrimidine Nucleotide Biosynthesis,59,0.82,2,0.587,L-glutamine; L-aspartic-acid
+PUR-NUC-SYN,Purine Nucleotide Biosynthesis,21,0.836,2,0.587,L-glutamine; L-aspartic-acid
+PWY-7385,"1,3-propanediol biosynthesis (engineered",7,0.836,2,-0.002,Glycerol; (+/-)-Glucose
+PWY-7118,chitin degradation to ethanol,17,0.86,2,0.172,Malic-acid; Ethanol
+PWY-2181,free phenylpropanoid acid biosynthesis,51,0.876,2,-0.058,Sinapic-acid; Ferulic-acid
+PWY-7383,"anaerobic energy metabolism (invertebrates, cytosol",27,0.881,3,0.452,L-aspartic-acid; Malic-acid; L-alanine
+REDCITCYC,TCA cycle VIII (helicobacter,9,0.885,2,0.308,Citrate; Malic-acid
+GLYCOLYSIS-TCA-GLYOX-BYPASS,"superpathway of glycolysis, pyruvate dehydrogenase, TCA, and glyoxylate bypass",67,0.903,2,0.308,Citrate; Malic-acid
+P122-PWY,heterolactic fermentation,48,1.007,2,0.134,(+/-)-Glucose; Ethanol
+SUCROSE-DEG,Sucrose Degradation,62,1.071,3,0.095,Sucrose; (+/-)-Glucose; Ethanol
+PWY66-409,superpathway of purine nucleotide salvage,13,1.095,2,0.587,L-glutamine; L-aspartic-acid
+N-CONTAINING-SECONDARY-CMPD-DEG,Nitrogen Containing Secondary Compound Degradation,87,1.169,2,0.02,Caffeine; (+/-)-Glucose
+PWY-7345,superpathway of anaerobic sucrose degradation,55,1.221,2,0.161,Sucrose; Ethanol
+PWY-5168,ferulate and sinapate biosynthesis,6,1.391,4,-0.057,Sinapic-acid; 4-Hydroxy-3-methoxycinnamaldehyde; Ferulic-acid; Sinapaldehyde
+PHENYLPROPANOID-DERIVATIVE-DEG,Phenylpropanoid Derivative Degradation,56,1.514,2,-0.027,Coniferyl-alcohol; Ferulic-acid

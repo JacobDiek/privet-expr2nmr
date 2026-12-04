@@ -1,0 +1,61 @@
+skipped salidroside_hmdb_pred_D2O_600.jdx: peaks all below 1 ppm (broken prediction)
+
+Usable extra spectra: 12
+  acteoside         lit   exp  CD3OD  400 MHz  35 peaks  TENTATIVE (non-aqueous solvent)
+  chlorogenic_acid  hmdb  exp  H2O    500 MHz  75 peaks  experimental
+  chlorogenic_acid  hmdb  pred D2O    600 MHz  52 peaks  TENTATIVE (predicted)
+  echinacoside      lit   exp  CD3OD  400 MHz  36 peaks  TENTATIVE (non-aqueous solvent)
+  galactinol        hmdb  pred D2O    600 MHz  52 peaks  TENTATIVE (predicted)
+  hydroxytyrosol    hmdb  pred D2O    600 MHz  24 peaks  TENTATIVE (predicted)
+  mannitol          hmdb  exp  H2O    500 MHz  24 peaks  experimental
+  quinic_acid       hmdb  pred H2O    600 MHz  36 peaks  TENTATIVE (predicted)
+  raffinose         hmdb  pred D2O    600 MHz  70 peaks  TENTATIVE (predicted)
+  salidroside       lit   exp  CD3OD  400 MHz  35 peaks  TENTATIVE (non-aqueous solvent)
+  specnuezhenide    lit   exp  CD3OD  400 MHz  28 peaks  TENTATIVE (non-aqueous solvent)
+  stachyose         hmdb  exp  H2O    600 MHz  5 peaks  experimental
+
+Best basis-set match for each new compound (score >= 0.70 = confident, as for GISSMO):
+  acteoside         root  basis set 42: 0.38 (weak TENTATIVE); previous best 1-Amino-2-propanol 0.56
+  acteoside         shoot basis set 21: 0.24 (weak TENTATIVE); previous best Methylmalonic-acid 0.53
+  chlorogenic_acid  root  basis set 17: 0.21 (weak); previous best Dopamine 0.41
+  chlorogenic_acid  shoot basis set 14: 0.21 (weak); previous best Dopamine 0.42
+  chlorogenic_acid  root  basis set  5: 0.14 (weak TENTATIVE); previous best Sucrose 0.94
+  chlorogenic_acid  shoot basis set  4: 0.19 (weak TENTATIVE); previous best N-Acetyl-L-glutamic-acid 0.38
+  echinacoside      root  basis set 25: 0.22 (weak TENTATIVE); previous best Isobutyric-acid 0.29
+  echinacoside      shoot basis set 30: 0.19 (weak TENTATIVE); previous best Pyridoxal 0.29
+  galactinol        root  basis set  7: 0.34 (weak TENTATIVE); previous best Myo-Inositol 0.84
+  galactinol        shoot basis set  8: 0.32 (weak TENTATIVE); previous best Myo-Inositol 0.82
+  hydroxytyrosol    root  basis set 28: 0.34 (weak TENTATIVE); previous best Sulfoacetic-acid 0.62
+  hydroxytyrosol    shoot basis set  2: 0.31 (weak TENTATIVE); previous best Sucrose 0.92
+  mannitol          root  basis set  3: 0.67 (weak); previous best L-Homoserine 0.50  <- new best
+  mannitol          shoot basis set  1: 0.71 (confident); previous best L-Homoserine 0.54  <- new best
+  quinic_acid       root  basis set 15: 0.26 (weak TENTATIVE); previous best L-glutamine 0.94
+  quinic_acid       shoot basis set 29: 0.17 (weak TENTATIVE); previous best Methanol 0.64
+  raffinose         root  basis set 46: 0.46 (weak TENTATIVE); previous best Muco-inositol 0.45  <- new best
+  raffinose         shoot basis set  5: 0.41 (weak TENTATIVE); previous best (+/-)-Glucose 0.79
+  salidroside       root  basis set 40: 0.24 (weak TENTATIVE); previous best L-aspartic-acid 0.67
+  salidroside       shoot basis set 24: 0.24 (weak TENTATIVE); previous best Sulfoacetic-acid 0.62
+  specnuezhenide    root  basis set  5: 0.40 (weak TENTATIVE); previous best Sucrose 0.94
+  specnuezhenide    shoot basis set 18: 0.48 (weak TENTATIVE); previous best Sulfoacetic-acid 0.77
+  stachyose         root  basis set  1: 0.25 (weak); previous best 2-Chloroethanol 0.41
+  stachyose         shoot basis set  3: 0.25 (weak); previous best 2-Chloroethanol 0.40
+
+Unannotated basis sets that now have a confident match: 1
+  shoot 1: mannitol 0.71 (confident)
+
+New compounds linked to a privet enzyme (ModelSEED): 6 (chlorogenic_acid, galactinol, mannitol, quinic_acid, raffinose, stachyose)
+
+Planned test, original library (215 network compounds):
+  root: 34 unannotated basis sets, 22 root-predicted compounds, mean best 0.318 vs null 0.298, p = 0.351
+  shoot: 24 unannotated basis sets, 16 shoot-predicted compounds, mean best 0.273 vs null 0.252, p = 0.283
+
+Planned test, with the extra spectra (221 network compounds):
+  root: 34 unannotated basis sets, 22 root-predicted compounds, mean best 0.318 vs null 0.304, p = 0.406
+  shoot: 24 unannotated basis sets, 17 shoot-predicted compounds, mean best 0.328 vs null 0.262, p = 0.027
+
+Planned test, with the extra spectra, artifact gene links removed (220 network compounds):
+  root: 34 unannotated basis sets, 22 root-predicted compounds, mean best 0.318 vs null 0.299, p = 0.352
+  shoot: 24 unannotated basis sets, 16 shoot-predicted compounds, mean best 0.273 vs null 0.253, p = 0.295
+
+Artifact gene links removed in the last run:
+  cpd00314 mannitol: linked only through chitinase/GST ECs on a mis-annotated reaction

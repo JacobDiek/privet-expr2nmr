@@ -1,0 +1,10 @@
+compound        n_prod n_cons prod_lfc cons_lfc predicted(prod-cons) all_linked  NMR_log2R/S
+glucose             82     23    +0.36    -0.35      +0.70      +0.30      -2.01
+sucrose              0      7    +0.00    -0.11      +0.11      +0.17      -0.48
+L-alanine            4      0    -0.71    +0.00      -0.71      -0.69      +0.27
+citrate              2      6    +0.73    +1.30      -0.57      +1.15      +1.65
+malate               0      2    +0.00    -0.22      +0.22      -0.32      +1.49
+myo-inositol         7      4    -1.42    +0.65      -2.07      -1.04      +0.47
+tyrosol              0      0    +0.00    +0.00      +0.00      +0.31      -0.81
+sign agreement, source-sink model: 1 / 7 ; spearman -0.43
+sign agreement, all linked genes: 1 / 7 ; spearman -0.11

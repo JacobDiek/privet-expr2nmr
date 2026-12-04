@@ -1,0 +1,27 @@
+network GISSMO compounds: 215; root-predicted 22, leaf-predicted 16
+root basis sets (unannotated n=34) vs root-predicted set (k=22): mean best score 0.318, null 0.298, perm p=0.3509
+root basis sets (unannotated n=34) vs shoot-predicted set (k=16): mean best score 0.267, null 0.271, perm p=0.5280
+shoot basis sets (unannotated n=24) vs root-predicted set (k=22): mean best score 0.288, null 0.275, perm p=0.3654
+shoot basis sets (unannotated n=24) vs shoot-predicted set (k=16): mean best score 0.273, null 0.252, perm p=0.2841
+
+Confident matches (score>=0.70) and gene support:
+root 2 Citrate 0.94 leaf_up 0 root_up 10 p_root 0.0019 p_leaf 1
+root 4 Malic-acid 0.84 leaf_up 8 root_up 14 p_root 0.229 p_leaf 0.88
+root 5 Sucrose 0.94 leaf_up 15 root_up 13 p_root 0.825 p_leaf 0.289
+root 7 Myo-inositol 0.84 leaf_up 31 root_up 20 p_root 0.985 p_leaf 0.029
+root 8 L-alanine 0.95 leaf_up 22 root_up 15 p_root 0.959 p_leaf 0.0797
+root 10 L-carnitine 0.97 leaf_up 0 root_up 12 p_root 0.000542 p_leaf 1
+root 13 Pyruvic-acid 0.98 leaf_up 46 root_up 54 p_root 0.496 p_leaf 0.583
+root 15 L-glutamine 0.94 leaf_up 26 root_up 26 p_root 0.738 p_leaf 0.359
+root 20 L-carnitine 0.97 leaf_up 0 root_up 12 p_root 0.000542 p_leaf 1
+root 21 L-aspartic-acid 0.84 leaf_up 14 root_up 19 p_root 0.383 p_leaf 0.741
+root 22 (+/-)-Glucose 0.75 leaf_up 55 root_up 71 p_root 0.286 p_leaf 0.771
+root 33 L-carnitine 0.93 leaf_up 0 root_up 12 p_root 0.000542 p_leaf 1
+root 36 Betaine 0.83 leaf_up 0 root_up 1 p_root 0.534 p_leaf 1
+shoot 2 Sucrose 0.92 leaf_up 15 root_up 13 p_root 0.825 p_leaf 0.289
+shoot 5 (+/-)-Glucose 0.79 leaf_up 55 root_up 71 p_root 0.286 p_leaf 0.771
+shoot 7 Malic-acid 0.81 leaf_up 8 root_up 14 p_root 0.229 p_leaf 0.88
+shoot 8 Myo-inositol 0.82 leaf_up 31 root_up 20 p_root 0.985 p_leaf 0.029
+shoot 18 L-anserine 0.66 leaf_up 0 root_up 0 p_root 1 p_leaf 1
+shoot 27 Ferulic-acid 0.77 leaf_up 9 root_up 9 p_root 0.702 p_leaf 0.475
+shoot 28 Pyruvic-acid 0.95 leaf_up 46 root_up 54 p_root 0.496 p_leaf 0.583

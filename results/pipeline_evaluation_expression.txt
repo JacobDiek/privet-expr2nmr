@@ -1,0 +1,7 @@
+weights=expression; library compounds with reactions=417
+T1 root: cosine(predicted, observed mean) = 0.475; random-compound null 0.459 (95th pct 0.503); p=0.2739
+   uniform weights over all library compounds: 0.508
+T1 shoot: cosine(predicted, observed mean) = 0.420; random-compound null 0.405 (95th pct 0.449); p=0.2829
+   uniform weights over all library compounds: 0.449
+T2 sample classification accuracy = 0.184 (n=38); gene-swap null mean 0.500 (2.5-97.5%: 0.158-0.843); one-sided p=0.9720; p(acc<=obs)=0.0370
+T3 difference-spectrum r = -0.023; gene-swap null mean +0.000; one-sided p=0.7023; two-sided p=0.6154

@@ -1,0 +1,4 @@
+two-sided p=0.3263; HUB=['cpd00020', 'cpd00023', 'cpd00024', 'cpd00036'] dedup_by_compounds=False
+pathways tested: 107; rho=-0.179; null mean -0.003; one-sided p=0.8331
+two-sided p=0.0025; HUB=[] dedup_by_compounds=False
+pathways tested: 234; rho=-0.378; null mean +0.000; one-sided p=0.9989

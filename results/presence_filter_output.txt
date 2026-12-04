@@ -1,0 +1,5 @@
+metabolic GISSMO compounds: 420
+TPM>=1 root : compounds with expressed enzymes k=212/420; mean best score 0.581 vs null 0.555 (p=0.0339); basis sets whose top metabolic hit has an expressed privet enzyme: 23/47 (expected 23.7)
+TPM>=1 shoot: compounds with expressed enzymes k=212/420; mean best score 0.522 vs null 0.504 (p=0.1556); basis sets whose top metabolic hit has an expressed privet enzyme: 20/31 (expected 15.6)
+TPM>=5 root : compounds with expressed enzymes k=208/420; mean best score 0.581 vs null 0.553 (p=0.0285); basis sets whose top metabolic hit has an expressed privet enzyme: 23/47 (expected 23.3)
+TPM>=5 shoot: compounds with expressed enzymes k=206/420; mean best score 0.522 vs null 0.503 (p=0.1319); basis sets whose top metabolic hit has an expressed privet enzyme: 20/31 (expected 15.2)

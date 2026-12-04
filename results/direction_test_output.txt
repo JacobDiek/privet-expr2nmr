@@ -1,0 +1,7 @@
+enzyme genes in network: 3172 (significant 1827); network GISSMO compounds: 212
+thr=0.4 sig genes     n_compounds= 59 rho=+0.073 null mean=+0.007 one-sided p=0.3450
+thr=0.4 all expressed n_compounds= 62 rho=+0.042 null mean=+0.002 one-sided p=0.3932
+thr=0.5 sig genes     n_compounds= 40 rho=+0.033 null mean=+0.011 one-sided p=0.4642
+thr=0.5 all expressed n_compounds= 41 rho=+0.002 null mean=+0.004 one-sided p=0.5005
+thr=0.6 sig genes     n_compounds= 23 rho=+0.111 null mean=+0.002 one-sided p=0.3640
+thr=0.6 all expressed n_compounds= 24 rho=+0.102 null mean=+0.001 one-sided p=0.3725
